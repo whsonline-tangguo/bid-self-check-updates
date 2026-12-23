@@ -1,0 +1,9 @@
+{
+    "version":  "v3.21",
+    "date":  "2026-12-23",
+    "size":  1192448,
+    "sha256":  "3505f7576e00edd41d78a710bbd143defad6a6d57a88150600df439b2bce44c3",
+    "notes":  "• 新增：单文件一键版安装完成后自动进行「主界面窗口打开检测」（最长监测 9 秒校验主窗口句柄是否成功显示）；若发生闪退、被杀软挂起或主界面未弹出，自动采集系统环境、安全软件进程、释放文件清单、退出码及标准错误输出生成 `startup-diag-*.log` 诊断日志，并一键打开日志目录供开发者精准定位修复。",
+    "download_url":  "https://gh-proxy.com/https://raw.githubusercontent.com/whsonline-tangguo/bid-self-check-updates/main/app.exe",
+    "report_webhook":  ""
+}
